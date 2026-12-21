@@ -1,0 +1,5 @@
+name,sku,category,price,cost,stock,reorder_level,expiry_date,unit
+Fresh Milk 1L,DAI-001,Dairy,68,52,8,20,2026-12-21,packs
+Whole Wheat Bread,BAK-001,Bakery,45,31,12,16,2026-12-20,packs
+Fresh Tomatoes,VEG-001,Vegetables,38,24,31,12,2026-12-24,kg
+Digestive Biscuits,SNA-001,Snacks,30,19,54,24,2027-03-10,packs

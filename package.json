@@ -1,0 +1,8 @@
+{
+  "name": "smartretail",
+  "private": true,
+  "scripts": {
+    "dev": "python backend/app.py",
+    "start": "python backend/app.py"
+  }
+}
