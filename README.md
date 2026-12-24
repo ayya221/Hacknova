@@ -137,3 +137,13 @@ Before production use:
 8. CSV uploads are limited to 5 MB, accept `.csv`/CSV MIME types, require product/name and quantity/units/sales columns, strip spreadsheet formula prefixes, and cap rows at 5,000.
 9. Protected API routes verify the Supabase access token, derive the user's shop from `auth.uid()`, and use RLS plus ownership checks. Do not send `shop_id` or `user_id` to protected routes.
 10. Verify in the browser console that there are no service-role values, and verify API calls fail with 401/403/429 without a valid session or ownership.
+11. ## Tech Stack
+- **Frontend:** Static HTML, CSS, JavaScript (deployed on Vercel / Netlify)
+- **Backend:** Python FastAPI REST API
+- **Database:** Supabase (PostgreSQL + RLS policies)
+
+## Quick Start (Local)
+1. **Clone the repo**
+   ```bash
+   git clone [https://github.com/ayya221/Hacknova.git](https://github.com/ayya221/Hacknova.git)
+   cd Hacknova
